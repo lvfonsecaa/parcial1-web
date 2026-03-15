@@ -1,17 +1,23 @@
-export default function Footer({
+import { getDictionary } from "../[lang]/dictionaries";
 
+export default async function Footer({
+  lang,
 }: {
+  lang: string;
 }) {
+  const dict = await getDictionary(lang);
+
   return (
-  <footer className="fixed bottom-0 w-full bg-[#BBCCBB]">
-    <div className="mx-auto flex max-w-7xl items-center justify-between p-2">
+    <footer className="fixed bottom-0 w-full bg-[#BBCCBB]">
+      <div className="mx-auto flex max-w-7xl items-center justify-between p-2">
         <p className="font-semibold">
-          © 2026 Harry Potter App. Todos los derechos reservados.
+          {dict.footer.rights}
         </p>
 
         <p className="font-semibold">
-          Desarrollado para: ISIS3710
+          {dict.footer.developed} ISIS3710
         </p>
       </div>
-  </footer>);
+    </footer>
+  );
 }

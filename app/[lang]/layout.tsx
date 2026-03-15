@@ -19,7 +19,7 @@ export default async function RootLayout({
         <main>
           {children}
         </main>
-        <Footer></Footer>
+        <Footer lang={lang} />
       </body>
     </html>
   );

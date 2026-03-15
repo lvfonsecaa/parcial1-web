@@ -13,5 +13,9 @@
     "length": "Longitud",
     "noHouse": "Sin casa",
     "notAvailable": "N/A"
+  },
+  "footer": {
+    "rights": "© 2026 Harry Potter App. Todos los derechos reservados.",
+    "developed": "Desarrollado para:"
   }
 }

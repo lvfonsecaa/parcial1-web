@@ -13,5 +13,10 @@
     "length": "Length",
     "noHouse": "No house",
     "notAvailable": "N/A"
+  },
+  "footer": {
+    "rights": "© 2026 Harry Potter App. All rights reserved.",
+    "developed": "Developed for:"
   }
+  
 }
