@@ -1,13 +1,13 @@
-import Link from 'next/link'
 import { getDictionary } from './dictionaries'
 import Personajes from "../components/Personajes"
+import type { Metadata } from "next";
 
 
-async function getPersonajes () {
-    const response = await fetch("https://hp-api.onrender.com/api/characters")
-    const data = await response.json();
-    return data
-} 
+export const metadata: Metadata = {
+  title: "Listado de personajes - HarryPotterApp",
+  description:
+    "Explora el universo mágico de Harry Potter: un listado completo de personajes con su casa, especie y datos principales.",
+};
 
 export default async function Page({
   params,
@@ -16,26 +16,19 @@ export default async function Page({
 }) {
   const { lang } = await params
   const dict = await getDictionary(lang)
-  const personajes = await getPersonajes()
-  console.log(personajes.id)
 
   return (
-    <div>
-      <h2>
-        Personajes de Harry Potter
-      </h2>
+      <main className="bg-[#e0e0e0]">
+      <section className="px-6 pt-8 pb-4 text-center">
+        <h1 className="mb-6 text-4xl font-bold text-[#FDB608]">
+          {dict.home.title}
+        </h1>
 
-      <p>
-        Explora el universo mágico de Harry Potter: un listado completo de personajes con su casa, especie y datos principales.
-      </p>
-
-      <div>
-        <h3>{personajes.id}</h3>
-        <p>{personajes.house}</p>
-      </div>
-
-      <Personajes></Personajes>
-
-    </div>
+        <p className="mx-auto max-w-4xl text-base text-black">
+          {dict.home.description}
+        </p>
+      </section>
+      <Personajes lang={lang}/>
+    </main>
   )
 }

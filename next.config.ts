@@ -5,8 +5,12 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'https://www.clipartmax.com/png/full/71-713336_harry-potter-logo-harry-potter-logo-png.png',
-        pathname: '/image/harrypotter'
+        hostname: 'www.clipartmax.com',
+        pathname: '/png/full/71-713336_harry-potter-logo-harry-potter-logo-png.png',
+      },
+      {
+        protocol: "https",
+        hostname: "ik.imagekit.io",
       },
     ],
   },

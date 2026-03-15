@@ -1,0 +1,17 @@
+{
+  "home": {
+    "title": "Harry Potter Characters",
+    "description": "Explore the magical world of Harry Potter: a complete list of characters with their house, species and main information."
+  },
+  "detail": {
+    "title": "Character detail",
+    "description": "Detailed information about the character.",
+    "house": "House",
+    "gender": "Gender",
+    "core": "Core",
+    "wood": "Wood",
+    "length": "Length",
+    "noHouse": "No house",
+    "notAvailable": "N/A"
+  }
+}

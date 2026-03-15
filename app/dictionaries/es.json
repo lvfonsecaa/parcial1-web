@@ -1,0 +1,17 @@
+{
+  "home": {
+    "title": "Personajes de Harry Potter",
+    "description": "Explora el universo mágico de Harry Potter: un listado completo de personajes con su casa, especie y datos principales."
+  },
+  "detail": {
+    "title": "Detalle del personaje",
+    "description": "Información detallada del personaje.",
+    "house": "Casa",
+    "gender": "Género",
+    "core": "Núcleo",
+    "wood": "Madera",
+    "length": "Longitud",
+    "noHouse": "Sin casa",
+    "notAvailable": "N/A"
+  }
+}
